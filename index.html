@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src &apos;none&apos;; script-src &apos;sha256-4bzdGzopLxZEG4Kwas6LV9VqBnyY+Ax331w8CfYQoaE=&apos; blob:; connect-src &apos;self&apos; data: blob:; style-src &apos;unsafe-inline&apos;; img-src &apos;self&apos; data: blob:; font-src data:; worker-src blob:; form-action &apos;none&apos;; base-uri &apos;none&apos;; object-src &apos;none&apos;"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>登录 · AtelierFlow 内衣设计工作台</title>
+<link rel="icon" href="./favicon.svg">
+<style id="start-style">
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:#f6f5f1;color:#2b2629;display:grid;place-items:center;font:1rem/1.65 'Segoe UI','Microsoft YaHei UI','PingFang SC',sans-serif;padding:4vw}
+main{max-width:980px;width:100%;display:grid;grid-template-columns:1.12fr 1fr;background:white;box-shadow:0 15px 55px #3d242214;border-radius:18px;overflow:hidden}
+section,article{padding:clamp(30px,4.3vw,56px)}
+article{background:linear-gradient(145deg,#57182a,#892e43);color:#fff8f2;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+header{display:flex;align-items:center;gap:10px;font-size:1.4rem;font-weight:600;letter-spacing:-.04em}
+header img{width:33px;border:1px solid #ffd5c955;border-radius:9px}
+figure{margin:0}
+svg{display:block;width:100%;max-height:205px}
+figcaption,small,details,p{font-size:.9rem;color:#706668;line-height:1.7}
+figcaption{color:#eccbd1;display:flex;justify-content:space-between;margin-top:6px;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0}
+h1{font-size:1.8rem;margin:4px 0}
+h2{font-size:1.35rem}
+article p{margin-top:8px;color:#ffe8e3;font-size:1rem}
+small{color:#902d42;font-weight:bold}
+label{font-size:.9rem;font-weight:600;display:block;margin:18px 0 6px}
+input,button{width:100%;font:inherit;border-radius:8px;border:1px solid #cdc6c4;background:#fff;padding:11px 14px;color:inherit}
+button,summary{cursor:pointer}
+button[type=submit]{background:#87283e;color:white;border:none;font-weight:600;margin-top:24px}
+button[type=submit]:hover{background:#6e1b2f}
+button:disabled{opacity:.65}
+.pw{position:relative}
+.pw input{padding-right:66px}
+.pw button{position:absolute;right:4px;top:4px;bottom:4px;width:58px;padding:0;color:#87283e;border:none;font-size:.9rem}
+:focus-visible{outline:3px solid #c98082;outline-offset:2px}
+#feedback{margin:10px 0;color:#9a1438;font-weight:600}
+details{border-top:1px solid #eee6df;margin-top:24px;padding-top:16px}
+summary{color:#5b454b;font-weight:600}
+details p{margin:8px 0}
+@media(max-width:740px){body{padding:18px}main{display:flex;flex-direction:column;max-width:480px}article,section{padding:24px}figure{display:none}article{gap:12px}article p{font-size:.93rem;margin:4px 0 0}h2{font-size:1.1rem}h1{font-size:1.55rem}header{font-size:1.18rem}header img{width:26px}}
+</style>
+</head>
+<body><main>
+<article>
+<header><img alt="" src="./favicon.svg">AtelierFlow</header>
+<figure>
+<svg viewBox="0 0 440 220" fill="none" stroke="#ffe3d6" stroke-width="1.5" stroke-linejoin="round" aria-label="无钢圈文胸正面结构图，标出需复核的杯口" role="img">
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" opacity=".13"/></pattern>
+ <g id="cup">
+ <path d="M102 78 89 12Q93 6 100 9l15 66M97 52l13-3m-14-3 13-3"/>
+ <path d="M15 136Q82 135 102 78L115 75Q176 106 210 147L220 145V202Q91 204 15 183Z" fill="#ffffff09"/>
+ <path d="M102 78C60 209 185 215 210 147M16 171Q91 190 220 190M84 112Q69 148 79 192M112 78Q115 159 173 186"/>
+ <path d="M19 178Q91 196 220 196M105 82C68 203 182 209 207 146M114 81Q173 113 207 151" stroke-width=".9" stroke-dasharray="3 3"/>
+ </g>
+</defs>
+<rect x="1" y="1" width="438" height="218" fill="url(#grid)" stroke="none"/>
+<use href="#cup"/><use href="#cup" transform="translate(440 0) scale(-1 1)"/>
+<path d="M220 72V219" stroke-dasharray="4 5" opacity=".5"/>
+<path d="M115 75Q176 106 210 147" stroke="#ffbb97" stroke-width="3"/>
+<circle cx="168" cy="106" r="4" fill="#ffe3d6"/>
+<path d="M168 106V43H213"/><text x="221" y="48" stroke="none" fill="#ffe3d6" font-size="15">杯口长</text>
+</svg>
+<figcaption><span>轻柔无钢圈文胸</span><span>75B　/　首样</span></figcaption>
+</figure>
+<div><h2>从一次杯口返修开始</h2><p>抬手时左杯口浮起。试着核对尺寸、写下返修要求，再把版房返修单交给版师。</p></div>
+</article>
+<section>
+<small>内衣设计工作台 1.4 · 邀请试用</small>
+<h1>登录工作台</h1>
+<p>请使用邀请人提供的固定版账号和试用口令，在本浏览器解锁。</p>
+<form method="post" autocomplete="off">
+<label for="account">测试账号</label><input id="account"  required maxlength="80" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="输入账号">
+<label for="password">试用口令</label><div class="pw"><input type="password" id="password"  autocomplete="current-password" required maxlength="128" placeholder="输入固定版口令"><button type="button" id="reveal" aria-label="显示密码">显示</button></div>
+<button type="submit">登录</button>
+<p id="feedback" role="alert"></p>
+<noscript>请开启 JavaScript 后登录工作台。</noscript>
+</form>
+<details><summary>第一次使用？查看试用说明</summary>
+<p>登录后点「使用说明」，可从样款直接进入试穿返修、核料或纸样试排。按任务选择即可。</p>
+<p>试用改动只保存在当前浏览器。请使用虚构资料，勿上传客户照片或保密纸样。当前标签页最长解锁 8 小时，退出后本机改动仍会保留。</p>
+</details>
+</section></main>
+<script>(async()=>{
+'use strict'
+const config={"name":"demo-8991833b19f812.bin","salt":"OZuJNgOrEkgTlXCm5dJ6NQ==","iv":"L1rCNh+3esXhaZwh"}
+const toBytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0))
+const form=document.querySelector('form')
+const pw=document.querySelector('#password')
+const acc=document.querySelector('#account')
+const message=document.querySelector('#feedback')
+const submit=form.querySelector('[type=submit]')
+const toggle=document.querySelector('#reveal')
+const sid='atelier-demo-session-'+config.name
+const btn=()=>{submit.disabled=false;submit.textContent='登录'}
+const end=()=>{
+ document.documentElement.style.visibility='hidden'
+ try{sessionStorage.removeItem(sid)}catch{}
+ history.replaceState(null,'',location.pathname)
+ location.reload()
+}
+const channel=typeof BroadcastChannel==='function'?new BroadcastChannel('atelierflow-fixed-logout'):null
+if(channel)channel.onmessage=end
+window.addEventListener('atelier-exit',()=>{channel?.postMessage('logout');end()})
+toggle.onclick=()=>{
+ pw.type=pw.type==='password'?'text':'password'
+ toggle.textContent=pw.type==='password'?'显示':'隐藏'
+ toggle.setAttribute('aria-label',pw.type==='password'?'显示口令':'隐藏口令')
+}
+let packageData
+async function unlock(raw,until){
+ const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt'])
+ if(!packageData){
+  const response=await fetch('./'+config.name,{credentials:'omit',redirect:'error'})
+  if(!response.ok)throw Error('file')
+  packageData=await response.arrayBuffer()
+ }
+ let data
+ try{
+  data=await crypto.subtle.decrypt({name:'AES-GCM',iv:toBytes(config.iv)},key,packageData)
+ }catch{throw Error('unlock')}
+ const stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))
+ const {js,css}=await new Response(stream).json()
+ if(!css||!js)throw Error('file')
+ if(until<=Date.now())return end()
+ try{sessionStorage.setItem(sid,JSON.stringify({k:btoa(String.fromCharCode(...raw)),until}))}catch{}
+ pw.value=''
+ document.title='AtelierFlow 1.4 · 内衣设计工作台'
+ document.getElementById('start-style').textContent=css
+ const root=document.createElement('div')
+ root.id='root'
+ document.body.replaceChildren(root)
+ const entry=URL.createObjectURL(new Blob([js],{type:'text/javascript'}))
+ try{await import(entry)}catch{
+  root.textContent='此浏览器未能打开工作台。请使用最新版 Edge 或 Chrome 重试。'
+  try{sessionStorage.removeItem(sid)}catch{}
+  return
+ }finally{URL.revokeObjectURL(entry)}
+ const expire=()=>{if(Date.now()>=until)end()}
+ window.addEventListener('pageshow',expire)
+ document.addEventListener('visibilitychange',expire)
+ setTimeout(expire,Math.max(1,until-Date.now()+50))
+}
+form.onsubmit=async event=>{
+ event.preventDefault()
+ if(submit.disabled)return
+ submit.disabled=true
+ submit.textContent='正在解锁…'
+ message.textContent=''
+ try{
+  const bytes=new TextEncoder().encode(JSON.stringify([acc.value.trim(),pw.value.trim()]))
+  const seed=await crypto.subtle.importKey('raw',bytes,'PBKDF2',false,['deriveBits'])
+  const raw=new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt:toBytes(config.salt)},seed,256))
+  await unlock(raw,Date.now()+8*3600000)
+ }catch(err){
+  message.textContent=err.message==='unlock'?'账号或口令不匹配，请使用固定版邀请信息。':'工作台未加载完成，请检查网络并重试。'
+  pw.select()
+  btn()
+ }
+}
+if(!globalThis.crypto?.subtle||!window.DecompressionStream){
+ submit.disabled=true
+ message.textContent='请复制此网址到最新版 Edge、Chrome 或 Safari 打开。'
+ return
+}
+try{
+ const cache=JSON.parse(sessionStorage.getItem(sid))
+ if(cache&&cache.until>Date.now()){
+  submit.disabled=true
+  submit.textContent='正在打开…'
+  await unlock(toBytes(cache.k),cache.until)
+ }else sessionStorage.removeItem(sid)
+}catch{btn()}
+})()</script></body></html>
